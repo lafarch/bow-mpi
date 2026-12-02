@@ -1,29 +1,43 @@
-# 2026-12-01 17:36  urls=data/urls.txt  repeticiones=3
-Libros (k): 8   Procesos (q): 2   Reparto: lpt   Repeticiones: 3
-Serial   : 16.5865 s  (descarga 16.5314 s, conteo 0.0517796 s)   [mediana]
-Paralelo : 14.77 s   [mediana]
-Speed-up por repeticion: 0.818854x 0.851141x 1.13507x
-Speed-up : 1.12299x  (eficiencia 0.561494)  (< 1.2x)
+# 2026-12-01 18:21  urls=data/urls_profe.txt  repeticiones=5
+Libros (k): 6   Procesos (q): 2   Reparto: lpt   Repeticiones: 5
+Serial   : 0.612025 s  (descarga 0.555366 s, conteo 0.0565342 s)   [mediana]
+Paralelo : 0.640565 s   [mediana]
+Speed-up por repeticion: 1.9721x 0.797694x 1.05204x 0.901503x 1.11296x
+Speed-up : 0.955445x  (eficiencia 0.477722)  (< 1.2x)
 Resultados IGUALES entre serial y paralelo. CSV: results/bow.csv
 
-Libros (k): 8   Procesos (q): 4   Reparto: lpt   Repeticiones: 3
-Serial   : 29.7149 s  (descarga 29.6655 s, conteo 0.0553497 s)   [mediana]
-Paralelo : 14.7236 s   [mediana]
-Speed-up por repeticion: 1.46631x 2.01819x 1.46555x
-Speed-up : 2.01819x  (eficiencia 0.504548)
+Libros (k): 6   Procesos (q): 4   Reparto: lpt   Repeticiones: 5
+Serial   : 0.689315 s  (descarga 0.601798 s, conteo 0.090451 s)   [mediana]
+Paralelo : 0.62412 s   [mediana]
+Speed-up por repeticion: 1.44759x 1.39499x 1.28369x 1.37007x 0.927208x
+Speed-up : 1.10446x  (eficiencia 0.276115)  (< 1.2x)
 Resultados IGUALES entre serial y paralelo. CSV: results/bow.csv
 
-Libros (k): 8   Procesos (q): 2   Reparto: cyclic   Repeticiones: 3
-Serial   : 16.4511 s  (descarga 16.3714 s, conteo 0.0615937 s)   [mediana]
-Paralelo : 13.6849 s   [mediana]
-Speed-up por repeticion: 1.06478x 1.82017x 2.28934x
-Speed-up : 1.20213x  (eficiencia 0.601067)
+Libros (k): 6   Procesos (q): 8   Reparto: lpt   Repeticiones: 5
+Serial   : 0.69179 s  (descarga 0.56737 s, conteo 0.0922962 s)   [mediana]
+Paralelo : 0.584765 s   [mediana]
+Speed-up por repeticion: 1.56649x 1.43664x 1.06241x 1.03915x 0.925952x
+Speed-up : 1.18302x  (eficiencia 0.147878)  (< 1.2x)
 Resultados IGUALES entre serial y paralelo. CSV: results/bow.csv
 
-Libros (k): 8   Procesos (q): 4   Reparto: cyclic   Repeticiones: 3
-Serial   : 16.394 s  (descarga 16.3279 s, conteo 0.0631682 s)   [mediana]
-Paralelo : 10.0409 s   [mediana]
-Speed-up por repeticion: 2.4104x 1.63272x 1.83716x
-Speed-up : 1.63272x  (eficiencia 0.408181)
+Libros (k): 6   Procesos (q): 2   Reparto: cyclic   Repeticiones: 5
+Serial   : 0.5966 s  (descarga 0.541924 s, conteo 0.0545635 s)   [mediana]
+Paralelo : 0.450028 s   [mediana]
+Speed-up por repeticion: 1.06553x 1.06592x 1.32569x 1.08074x 1.73004x
+Speed-up : 1.32569x  (eficiencia 0.662847)
+Resultados IGUALES entre serial y paralelo. CSV: results/bow.csv
+
+Libros (k): 6   Procesos (q): 4   Reparto: cyclic   Repeticiones: 5
+Serial   : 0.619701 s  (descarga 0.526733 s, conteo 0.0910127 s)   [mediana]
+Paralelo : 0.474998 s   [mediana]
+Speed-up por repeticion: 1.52581x 1.30464x 1.13222x 1.1502x 1.27154x
+Speed-up : 1.30464x  (eficiencia 0.32616)
+Resultados IGUALES entre serial y paralelo. CSV: results/bow.csv
+
+Libros (k): 6   Procesos (q): 8   Reparto: cyclic   Repeticiones: 5
+Serial   : 0.586985 s  (descarga 0.495036 s, conteo 0.0798105 s)   [mediana]
+Paralelo : 0.368468 s   [mediana]
+Speed-up por repeticion: 1.45691x 1.55723x 1.35247x 1.80498x 1.53563x
+Speed-up : 1.59304x  (eficiencia 0.19913)
 Resultados IGUALES entre serial y paralelo. CSV: results/bow.csv
 

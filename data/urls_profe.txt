@@ -1,0 +1,10 @@
+# Libros del profesor (repositorio octavio-gutierrez/computoparalelo2026b).
+# libroN.txt (palabras separadas por espacios) y libroN.csv (separadas por comas) tienen
+# las mismas palabras; el programa acepta cualquiera de los dos.
+https://raw.githubusercontent.com/octavio-gutierrez/computoparalelo2026b/main/libro1.txt
+https://raw.githubusercontent.com/octavio-gutierrez/computoparalelo2026b/main/libro2.txt
+https://raw.githubusercontent.com/octavio-gutierrez/computoparalelo2026b/main/libro3.txt
+https://raw.githubusercontent.com/octavio-gutierrez/computoparalelo2026b/main/libro4.txt
+https://raw.githubusercontent.com/octavio-gutierrez/computoparalelo2026b/main/libro5.txt
+https://raw.githubusercontent.com/octavio-gutierrez/computoparalelo2026b/main/libro6.txt
+ 
